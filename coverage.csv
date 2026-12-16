@@ -1,0 +1,17 @@
+vintage,metric,begins,ends,volume_start,volume_end,description,total,jurisdictions,unmatched,acute_ed,clean,grouped,states_with_dc
+2025-02-19,OP_18b,2023-04-01,2024-03-31,2023-01-01,2023-12-31,Average (median) time patients spent in the emergency department before leaving from the visit A lower number of minutes is better,4637,56,0,2813,2619,2602,51
+2025-02-19,OP_22,2023-01-01,2023-12-31,2023-01-01,2023-12-31,Left before being seen,4637,56,0,2813,2710,2710,51
+2025-04-30,OP_18b,2023-07-01,2024-06-30,2023-01-01,2023-12-31,Average (median) time patients spent in the emergency department before leaving from the visit A lower number of minutes is better,4625,56,0,2805,2612,2594,51
+2025-04-30,OP_22,2023-01-01,2023-12-31,2023-01-01,2023-12-31,Left before being seen,4625,56,0,2805,2696,2696,51
+2025-08-14,OP_18b,2023-10-01,2024-09-30,2023-01-01,2023-12-31,Average (median) time patients spent in the emergency department before leaving from the visit A lower number of minutes is better,4623,56,0,2791,2597,2580,51
+2025-08-14,OP_22,2023-01-01,2023-12-31,2023-01-01,2023-12-31,Left before being seen,4623,56,0,2791,2682,2682,51
+2025-11-26,OP_18b,2024-01-01,2024-12-31,2023-01-01,2023-12-31,Average (median) time patients spent in the emergency department before leaving from the visit A lower number of minutes is better,4659,56,0,2787,2593,2571,51
+2025-11-26,OP_22,2023-01-01,2023-12-31,2023-01-01,2023-12-31,Left before being seen,4659,56,0,2787,2676,2676,51
+2026-02-25,OP_18b,2024-04-01,2025-03-31,2024-01-01,2024-12-31,Average (median) time patients spent in the emergency department before leaving from the visit A lower number of minutes is better,4657,56,0,2782,2582,2569,51
+2026-02-25,OP_22,2024-01-01,2024-12-31,2024-01-01,2024-12-31,Left before being seen,4657,56,0,2782,2609,2609,51
+2026-05-13,OP_18b,2024-07-01,2025-06-30,2024-01-01,2024-12-31,"Average (median) time patients spent in the emergency department before leaving from the visit, excluding patients transferred to another facility or psychiatric care/mental health patients. A lower number of minutes is better",4660,56,0,2779,2578,2565,51
+2026-05-13,OP_22,2024-01-01,2024-12-31,2024-01-01,2024-12-31,Left before being seen,4660,56,0,2779,2603,2603,51
+2026-08-13,OP_18b,2024-10-01,2025-09-30,2024-01-01,2024-12-31,"Average (median) time patients spent in the emergency department before leaving from the visit, excluding patients transferred to another facility or psychiatric care/mental health patients. A lower number of minutes is better",4658,56,0,2767,2632,2554,51
+2026-08-13,OP_22,2024-01-01,2024-12-31,2024-01-01,2024-12-31,Left before being seen,4658,56,0,2767,2588,2588,51
+2026-11-12,OP_18b,2025-01-01,2025-12-31,2024-01-01,2024-12-31,"Average (median) time patients spent in the emergency department before leaving from the visit, excluding patients transferred to another facility or psychiatric care/mental health patients. A lower number of minutes is better",4655,56,0,2760,2625,2542,51
+2026-11-12,OP_22,2024-01-01,2024-12-31,2024-01-01,2024-12-31,Left before being seen,4655,56,0,2760,2578,2578,51
