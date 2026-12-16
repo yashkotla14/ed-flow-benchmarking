@@ -1,0 +1,10 @@
+.venv/
+raw/
+node_modules/
+dist/
+.vercel/
+test-results/
+__pycache__/
+.env*
+.ruff_cache/
+.DS_Store
