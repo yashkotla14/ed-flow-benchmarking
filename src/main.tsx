@@ -27,6 +27,12 @@ const defaults = {
   page: "0",
   saved: "",
 };
+const albany = {
+  state: "NY",
+  period: "OP_22-2026-11-12",
+  id: "330013",
+} as const;
+const albanyUrl = "?" + new URLSearchParams(albany);
 function read() {
   const params = new URLSearchParams(location.search);
   const f = { ...defaults };
@@ -79,7 +85,7 @@ function App() {
         .includes(f.q.trim().toLowerCase()),
   );
   const rows = filtered.filter((r) => !f.state || r.state === f.state);
-  const featured = rows.findIndex((r) => r.id === "330013");
+  const featured = rows.findIndex((r) => r.id === albany.id);
   if (featured > 0) rows.unshift(...rows.splice(featured, 1));
   const selected = rows.find((r) => r.id === f.id);
   const page = Math.min(
@@ -118,15 +124,28 @@ function App() {
                 : "Compare median stays from arrival to departure for discharged patients. These are historical figures."}
             </p>
           </div>
-          <button
-            className="primary"
-            onClick={() =>
-              change({ ...defaults, state: "NY", period: keys[2] })
-            }
-          >
-            New York walkthrough <ArrowRight />
-          </button>
+          <a className="primary" href={albanyUrl}>
+            New York walkthrough <ArrowRight size={16} />
+          </a>
         </div>
+        {Object.entries(defaults).every(
+          ([key, value]) => f[key as keyof typeof f] === value,
+        ) && (
+          <aside className="finding" aria-labelledby="finding-title">
+            <div>
+              <h2 id="finding-title">Albany improved, but the gap remained.</h2>
+              <p>
+                At Albany Medical Center Hospital, <strong>5%</strong> of
+                emergency patients left before being seen in 2024, down from{" "}
+                <strong>6%</strong> in 2023. The median at similar U.S.
+                hospitals was <strong>2%</strong> in both years.
+              </p>
+            </div>
+            <a href={albanyUrl}>
+              See the evidence and what to check next <ArrowRight size={16} />
+            </a>
+          </aside>
+        )}
         <div className="filters">
           <label>
             Location

@@ -15,6 +15,16 @@ for (const width of [1360, 390])
       path: "test-results/home" + width + ".png",
       fullPage: true,
     });
+    const panel = page.locator(".evidence");
+    const finding = page.getByRole("complementary");
+    await expect(finding).toContainText(
+      "5% of emergency patients left before being seen in 2024, down from 6% in 2023",
+    );
+    await finding.getByRole("link").click();
+    await expect(panel).toContainText("Albany Medical Center Hospital");
+    await expect(panel).toContainText("What to check next");
+    await expect(panel).toBeInViewport();
+    await page.goBack();
     await page
       .locator('g[aria-label^="New York"]')
       .click({ position: { x: 33, y: 28 } });
@@ -22,9 +32,12 @@ for (const width of [1360, 390])
     await expect(first).toContainText("+72 min");
     await page.getByText("New York walkthrough").click();
     await expect(first).toContainText("+3 pp");
+    await expect(panel).toBeFocused();
+    await expect(panel).toContainText("Albany Medical Center Hospital");
+    await expect(panel).toBeInViewport();
+    await page.getByLabel("Close evidence").click();
     await first.focus();
     await first.press("Enter");
-    const panel = page.locator(".evidence");
     await expect(panel).toBeFocused();
     await expect(panel).toContainText("Persistent gap");
     await expect(panel).toContainText("668 eligible peers");
