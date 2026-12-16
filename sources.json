@@ -1,0 +1,82 @@
+{
+  "catalog": {
+    "url": "https://data.cms.gov/provider-data/api/1/metastore/schemas/dataset/items",
+    "sha256": "6f9d8abf4cd4ea954f6a170796575bf128f77d9c9ccdcc259457c6bb7c471251",
+    "utc": "2026-12-16T18:17:00.156549+00:00"
+  },
+  "hospitals.json": {
+    "url": "https://data.cms.gov/provider-data/api/1/archive/aggregate/theme/hospitals/relative",
+    "sha256": "9a06047691a8bc12aaaf6ce78c52967a5ab822aa492b8b8576005e7b69d79238",
+    "utc": "2026-12-16T18:17:42.985811+00:00"
+  },
+  "map.zip": {
+    "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_20m.zip",
+    "sha256": "7bc773d83c01b6df69b8aada9c2b5983d97f22f4551947cc5c00b87c663223ef",
+    "utc": "2026-12-16T18:17:25.868633+00:00"
+  },
+  "xubh-q36u": {
+    "url": "https://data.cms.gov/provider-data/sites/default/files/resources/d3bf87c5505155f549d603688414f3c6_1793059553/Hospital_General_Information_2.csv",
+    "sha256": "ff2a82a7149975fb86348e7f901aa3bcd9f3701e8b0ecd0ab34702df193ff559",
+    "utc": "2026-12-16T18:17:09.346331+00:00"
+  },
+  "dictionary.pdf": {
+    "url": "https://data.cms.gov/provider-data/sites/default/files/data_dictionaries/hospital/HOSPITAL_Data_Dictionary.pdf",
+    "sha256": "9688c69950c0052ff3b0e1af05065c563aeb3dcc626a116b6dff4e70d31ee962",
+    "utc": "2026-12-16T18:18:00.998206+00:00"
+  },
+  "yv7e-xc69": {
+    "url": "https://data.cms.gov/provider-data/sites/default/files/resources/0437b5494ac61507ad90f2af6b8085a7_1792599910/Timely_and_Effective_Care-Hospital.csv",
+    "sha256": "473241c09b40010baa4b734d0b8bed540d2c275491368da5d08be4f19a019b92",
+    "utc": "2026-12-16T18:17:10.333358+00:00"
+  },
+  "2026-12-07.zip": {
+    "url": "https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/hospitals/hospitals_2026-12-07.zip",
+    "sha256": "9b2dfa3197bb9f56857b7e54cb30e0bbb04ca28ba55d81afbca662d8f7484a7d",
+    "utc": "2026-12-16T18:18:02.175927+00:00"
+  },
+  "2026-11-12.zip": {
+    "url": "https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/hospitals/hospitals_2026-11-12.zip",
+    "sha256": "a98d4c92037b0924ecb916264c846e3ed69e81de26bea9f38953bfaf765a9c89",
+    "utc": "2026-12-16T18:18:02.706001+00:00"
+  },
+  "2026-09-30.zip": {
+    "url": "https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/hospitals/hospitals_2026-09-30.zip",
+    "sha256": "991c40b1a271386187f8338ac6b7754e9f7fdd05b7e5d027022e67537176f659",
+    "utc": "2026-12-16T18:18:02.027084+00:00"
+  },
+  "2026-08-13.zip": {
+    "url": "https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/hospitals/hospitals_2026-08-13.zip",
+    "sha256": "0a4a8507cab940dbc49b248892f24391a822c7f0c4776cf4e37dddcc48862d77",
+    "utc": "2026-12-16T18:18:02.530222+00:00"
+  },
+  "2026-05-13.zip": {
+    "url": "https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/hospitals/hospitals_2026-05-13.zip",
+    "sha256": "a0816ffb0fdd9f1bd4fe1efe37928de71b604f2bd8b75c23925edaf6d9c9f7d0",
+    "utc": "2026-12-16T18:18:02.956936+00:00"
+  },
+  "2026-02-25.zip": {
+    "url": "https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/hospitals/hospitals_2026-02-25.zip",
+    "sha256": "0e8e9e1f64872d01102a9cb29223ab0c32eab87a42533b4486627e0ccb45c877",
+    "utc": "2026-12-16T18:18:03.338444+00:00"
+  },
+  "2025-11-26.zip": {
+    "url": "https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/hospitals/hospitals_2025-11-26.zip",
+    "sha256": "f3d447ccb50d2ba189c19bbb0d84f72031452bb36ca03b51df9e0d8924b52e72",
+    "utc": "2026-12-16T18:18:03.502589+00:00"
+  },
+  "2025-08-14.zip": {
+    "url": "https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/hospitals/hospitals_2025-08-14.zip",
+    "sha256": "0e75bec0d6bc52b562114eb619e0b620f272d6883af01614f629503f010f83f3",
+    "utc": "2026-12-16T18:18:04.305927+00:00"
+  },
+  "2025-04-30.zip": {
+    "url": "https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/hospitals/hospitals_2025-04-30.zip",
+    "sha256": "515977986a28c7279579ed639d2792781992e2cb1edf7100795c497c03818618",
+    "utc": "2026-12-16T18:18:03.862567+00:00"
+  },
+  "2025-02-19.zip": {
+    "url": "https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/hospitals/hospitals_2025-02-19.zip",
+    "sha256": "632d67c2a1c9a5840a8833e11f2961260c50b243f7bd0358f22f9ae5d58227f1",
+    "utc": "2026-12-16T18:18:04.174892+00:00"
+  }
+}
