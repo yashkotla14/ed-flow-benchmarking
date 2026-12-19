@@ -2,7 +2,7 @@
 
 ## Deliverables
 
-1. A public, free-to-visit Vercel portfolio site with no login, backend or runtime LLM cost.
+1. A public dashboard hosted on Vercel Hobby that runs without a login or backend.
 2. A reproducible pipeline and a data quality report: source dates, reporting coverage, missingness, peer eligibility, and recorded limitations.
 3. A New York case brief with an evidence-backed observation, sensitivity check, and specific operational follow-up. If the evidence does not support a flag, explain why instead.
 4. A short README for recruiters and an analyst methods appendix. Record a 90-second walkthrough only after the site works.
@@ -14,7 +14,7 @@
 | 1. Data audit | Latest release plus two years of archives inventoried; states and hospitals counted; definitions, windows, overlap and cohort coverage documented |
 | 2. Analysis | Test fixtures pass and a real comparison reconciles back to CMS; recommendation is stable or explicitly labeled sensitive |
 | 3. Interactive prototype | U.S. map, New York drill-down, evidence panel, and correct URL/CSV all work on desktop and mobile |
-| 4. Brief and release | Factual AI/template checks pass, usability and performance targets are measured, static deployment verified from a clean browser |
+| 4. Brief and release | Briefs match source records, usability and performance are measured, and the public site works in a clean browser |
 
 ## 90-second portfolio story
 

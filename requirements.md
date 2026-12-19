@@ -33,12 +33,12 @@ Use SQL joins on Facility ID, not hospital name. Join attributes as of the relea
 
 1. Python + DuckDB offline: download → validate → normalize → join → benchmark → export versioned, compact JSON/CSV plus simplified map shapes.
 2. React + TypeScript + Vite: filter and render in the browser. Separate a small overview bundle from on-demand detail files; load hospital detail by selection. URL parameters preserve state, measure, period, and facility ID. Client-side CSV mirrors the view.
-3. Vercel Hobby for the personal portfolio: deploy the static `dist/` build. No functions, backend service, database, runtime credentials, or model calls. Refresh by rerunning the pipeline and redeploying; display data vintage in the header. See [Vite on Vercel](https://vercel.com/docs/frameworks/frontend/vite) and [Hobby plan](https://vercel.com/docs/plans/hobby).
-4. Offline AI brief: feed only validated evidence rows and methodology. Render it after verification; fall back to a deterministic text template on any unsupported claim. Never expose a model key in the browser.
+3. Vercel Hobby for the personal portfolio: deploy the static `dist/` build. Only static files are deployed. The browser needs no runtime credentials. Refresh by rerunning the pipeline and redeploying; display data vintage in the header. See [Vite on Vercel](https://vercel.com/docs/frameworks/frontend/vite) and [Hobby plan](https://vercel.com/docs/plans/hobby).
+4. Build the review brief from the same hospital record and peer comparison shown in the chart. Include the reporting period, limitations, suggested follow-up and a link to the source archive.
 
 ## Tests and release gates
 
 - **Data:** Duplicate conflicts; ID leading zeros; malformed dates and scores; impossible percentages; missing sample; footnoted/suppressed values; unmatched facilities; definition changes; overlapping windows; and revised snapshots. Fail closed on an unexpected schema.
 - **Math:** Hand-check medians and gaps for eligible, below-threshold, missing-baseline and no-flag fixtures. Verify a state filter does not silently change nationwide benchmarks. Fixtures are labeled synthetic and never mixed with live data.
-- **AI:** Test cases with a clear gap, conflicting metrics, missing data, and overlapping windows. Require every number and direction to match an evidence record; zero fabricated causes, stale claims, or clinical recommendations in the release sample.
+- **Evidence:** Verify each value, period and direction against the selected record. Test clear gaps, conflicting measures, missing data and overlapping windows. Withhold unsupported conclusions about persistence or causes.
 - **UX:** Test keyboard selection, mobile layout, filter reset, empty result, chart/map synchronization, restored URL and exported rows. Set an initial transfer budget of 500 KB compressed on the overview (build target); measure a production preview before claiming performance.

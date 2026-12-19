@@ -29,7 +29,7 @@ A hospital quality director needs to decide where to spend limited review time. 
 
 **Later:** More measures, saved lists across devices, or additional guided walkthroughs. All states are browsable where CMS provides comparable public observations; coverage is not assumed complete.
 
-**Out:** Real-time wait estimates, patient routing or medical advice, causal claims, patient records, hospital rankings marketed as quality ratings, predictive staffing prescriptions, authentication, and a live chatbot or backend.
+**Out:** Real-time wait estimates, patient routing or medical advice, causal claims, patient records, hospital rankings marketed as quality ratings, predictive staffing prescriptions, authentication, and backend services.
 
 ## Release checks
 
